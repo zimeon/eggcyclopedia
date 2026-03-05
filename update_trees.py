@@ -81,7 +81,8 @@ def main():
         # output.tree.write(path = treefile, schema = "newick")
 
     if args.classification:
-        Classifications().write_classifications_table(trees)
+        # WARNING - This will not have species page links
+        Classifications().write_classifications_table(trees, {})
 
 
 if __name__ == "__main__":

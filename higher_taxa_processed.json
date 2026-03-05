@@ -23,6 +23,9 @@
     "common_name": "box family",
     "gbif_id": 6703
   },
+  "Buxales": {
+    "gbif_id": 5939628
+  },
   "Buxus": {
     "common_name": "Boxwood",
     "gbif_id": 2984666

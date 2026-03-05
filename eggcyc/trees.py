@@ -14,11 +14,13 @@ import pygbif
 class Trees():
     """Set of trees of interest."""
 
-    def __init__(self, filename=None):
+    def __init__(self, filename=None, load=False):
         """Initialize Trees object."""
         self.trees = {}
         if filename is not None:
             self.load_tree_list(filename)
+        elif load:
+            self.load_tree_list()
 
     def load_tree_list(self, filename="trees_processed.json"):
         """Load list of trees that we are generating pages for.

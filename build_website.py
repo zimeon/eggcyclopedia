@@ -16,7 +16,7 @@ from liquid import CachingFileSystemLoader, Environment, Mode
 import markdown
 from markdown.extensions.tables import TableExtension
 
-from eggcyc.trees import Trees
+from eggcyc import Trees, Classifications
 
 
 class FileProcessor():
@@ -96,7 +96,7 @@ class FileProcessor():
         for match in re.finditer(r"""\{%\s*include\s+"(\S+)"\s*%\}""", content):
             full_match = match.group(0)
             filename = match.group(1)
-            print("Found %s %s" % (match.group(0), match.group(1)))
+            logging.debug("Found %s %s", match.group(0), match.group(1))
             # Do a bit of a sanity check on filename
             if ".." in filename or "/" in filename:
                 logging.error("Unsafe characters in include filenme %s", filename)
@@ -377,13 +377,13 @@ class SiteProcessor():
                 corresponding egg page for that species
         """
         logging.warning("\n\n############# build_species_pages...")
-        trees = Trees().load_tree_list()
+        trees = Trees(load=True)
         species_pages = {}   # species -> species_page
-        for species in trees:
-            page = self.species_page(trees, species)
+        for species in trees.trees:
+            page = self.species_page(trees.trees, species)
             output_file = os.path.join(self.dst_dir, page)
             logging.debug(">>> creating %s and %s", page, output_file)
-            egg_base = self.species_egg_base(trees, species)
+            egg_base = self.species_egg_base(trees.trees, species)
             eggs = []
             for ext in ("1a.jpg", "1b.jpg", "1c.jpg"):
                 egg_photo = egg_base + ext
@@ -394,8 +394,8 @@ class SiteProcessor():
                 continue
             logging.debug(">>> got %s eggs", eggs)
             # Now build page
-            common_name = trees[species]["common_name"]
-            md = {"page": trees[species]}
+            common_name = trees.trees[species]["common_name"]
+            md = {"page": trees.trees[species]}
             md["page"]["source_format"] = ".md"
             md["page"]["title"] = common_name
             md["page"]["path_to_root"] = "../"  # so that we can keep relative links
@@ -413,20 +413,26 @@ class SiteProcessor():
         md = {"page": {"source_format": ".md"}}
         md["page"]["title"] = "Species"
         list = "<ul>\n"
-        for species in trees:
-            text = "%s (<i>%s<i>)" % (trees[species]["common_name"], species)
+        for species in trees.trees:
+            text = "%s (<i>%s<i>)" % (trees.trees[species]["common_name"], species)
             if species in species_pages:
                 text = '<a href="' + species_pages[species] + '">' + text + "</a>"
             list += "  <li>" + text + "</li>\n"
         list += "</ul>"
         md["list"] = list
         self.fp.render_md_page(self.dst_dir, "species.html", md, template="species")
-        return species_pages
+        return trees, species_pages
 
     def build_site(self):
         """Build site."""
+        # Species pages and species list
         self.scan_dst()
-        self.build_species_pages()
+        trees, species_pages = self.build_species_pages()
+        #
+        # Now add classifications table with links
+        logging.warning("\n\n############# classifications...")
+        Classifications().write_classifications_table(trees, species_pages)
+        #
         self.process_source()
         self.cleanup_dst()
         logging.warning("Done: %s, %d old files removed", self.fp.stats(), self.removed)

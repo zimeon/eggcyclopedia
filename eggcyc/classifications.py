@@ -16,7 +16,15 @@ class Classifications():
         self.higher_taxa = None
 
     def html_label(self, name, trees=None):
-        """HTML label with common and scientific names."""
+        """HTML label with common and scientific names.
+
+        Arguments:
+            name (str) - scientific name
+            trees (Trees) - Trees object with name data
+
+        Returns "Common Name <i>Scientific name<i>" of both are available, otherwise
+        just the scientific name in italics.
+        """
         html = "<i>" + name + "</i>"
         if name in self.higher_taxa and "common_name" in self.higher_taxa[name]:
             return self.higher_taxa[name]["common_name"] + " (" + html + ")"
@@ -50,7 +58,7 @@ class Classifications():
         Arguments:
             filename (str): name of file to write
         """
-        print(f"Writing higher taxa data to {filename}")
+        logging.info("Writing higher taxa data to %s", filename)
         with open(filename, "w", encoding="utf-8") as fh:
             json.dump(self.higher_taxa, fh, indent=2, sort_keys=True)
 
@@ -71,23 +79,25 @@ class Classifications():
                     name = r["name"]
                     key = r["key"]
                     if name in self.higher_taxa and "common_name" in self.higher_taxa[name]:
-                        print("Have data for %s" % (name))
+                        logging.debug("Have data for %s", name)
                     else:
                         to_look_up[name] = key
         # Do lookups where data missing
-        print("Need to lookup " + str(to_look_up))
+        logging.warning("Need to lookup %s", to_look_up)
         try:
             num_added = 0
-            for name in to_look_up:
-                key = to_look_up[name]
+            for name, key in to_look_up.items():
                 gbif = pygbif.species.name_usage(key=key, language="en")
-                if ("key" not in gbif) or (int(gbif["key"]) != int(key)) or ("vernacularName" not in gbif):
+                if ("key" not in gbif) or (int(gbif["key"]) != int(key)):
                     logging.warning("GBIF lookup for %s (key=%s) failed: %s", name, key, gbif)
                     continue
                 if name not in self.higher_taxa:
                     self.higher_taxa[name] = {}
                 self.higher_taxa[name]["gbif_id"] = int(key)
-                self.higher_taxa[name]["common_name"] = gbif["vernacularName"]
+                if "vernacularName" not in gbif:
+                    logging.warning("GBIF does not have common/vernacularName for %s (key=%s)", name, key)
+                else:
+                    self.higher_taxa[name]["common_name"] = gbif["vernacularName"]
                 num_added += 1
         except requests.exceptions.ConnectionError as e:
             logging.warning("GBIF lookup failed: %s", e)
@@ -95,12 +105,14 @@ class Classifications():
         if num_added > 0:
             self.write_higher_taxa()
 
-    def write_classifications_table(self, trees, class_table_filename="src/_includes/class_table.html"):
+    def write_classifications_table(self, trees, species_pages,
+                                    class_table_filename="src/_includes/class_table.html"):
         """Write an HTML table that represents the tree of classifications from GBIF species data.
 
         Arguments:
             trees (Trees) - a Trees object with data about all tree species to
                 be considered.
+            species_pages (dict) - lookup of species page URL by species name
         """
         self.get_higher_taxa_common_names(trees)
         last_rank = "KINGDOM"
@@ -179,7 +191,7 @@ class Classifications():
             last_rank = next_rank
         #
         # Write table
-        logging.info("Writing %s..." % class_table_filename)
+        logging.info("Writing %s...", class_table_filename)
         with open(class_table_filename, "w", encoding="utf-8") as fh:
             fh.write("""<div class="classification">\n<table>\n""")
             fh.write("<tr>\n")
@@ -195,6 +207,9 @@ class Classifications():
                             # rotated
                             fh.write("""<td rowspan="%d"><div class="rotated">%s</div></td>\n""" % (name_counts[name], self.html_label(name, trees)))
                         else:
-                            fh.write("""<td rowspan="%d">%s</td>\n""" % (name_counts[name], self.html_label(name, trees)))
+                            text = self.html_label(name, trees)
+                            if rank == "SPECIES" and name in species_pages:
+                                text = '<a href="' + species_pages[name] + '">' + text + "</a>"
+                            fh.write("""<td rowspan="%d">%s</td>\n""" % (name_counts[name], text))
                 fh.write("</tr>\n")
             fh.write("</table>\n</div>\n")
