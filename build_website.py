@@ -414,9 +414,11 @@ class SiteProcessor():
         md["page"]["title"] = "Species"
         list = "<ul>\n"
         for species in trees.trees:
-            text = "%s (<i>%s<i>)" % (trees.trees[species]["common_name"], species)
+            text = "%s (<i>%s</i>)" % (trees.trees[species]["common_name"], species)
             if species in species_pages:
                 text = '<a href="' + species_pages[species] + '">' + text + "</a>"
+            if "gbif_id" in trees.trees[species]:
+                text += ' [<a href="https://www.gbif.org/species/%s">GBIF</a>]' % (trees.trees[species]["gbif_id"])
             list += "  <li>" + text + "</li>\n"
         list += "</ul>"
         md["list"] = list
