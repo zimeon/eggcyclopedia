@@ -51,7 +51,7 @@ class FileProcessor():
         Call this again if the site variables are updated.
         """
         # Set up liquid template engie
-        loader = CachingFileSystemLoader(self.templates_dir, ext=".html", cache_size=100)
+        loader = CachingFileSystemLoader(self.templates_dir, ext=".html") #, page_size=100)
         self.liquid_env = Environment(loader=loader, tolerance=Mode.STRICT, globals={"site": self.site_variables})
 
     def ignore_file(self, filename):
