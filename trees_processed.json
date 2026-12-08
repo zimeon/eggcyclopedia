@@ -38,7 +38,7 @@
         "rank": "SPECIES"
       }
     ],
-    "gbif_id": "3189866",
+    "gbif_id": 3189866,
     "ott_id": 948925
   },
   "Acer saccharinum": {
@@ -80,7 +80,7 @@
         "rank": "SPECIES"
       }
     ],
-    "gbif_id": "3189837",
+    "gbif_id": 3189837,
     "ott_id": 266103
   },
   "Acer saccharum": {
@@ -122,7 +122,7 @@
         "rank": "SPECIES"
       }
     ],
-    "gbif_id": "3189859",
+    "gbif_id": 3189859,
     "ott_id": 948916
   },
   "Ailanthus altissima": {
@@ -164,8 +164,50 @@
         "rank": "SPECIES"
       }
     ],
-    "gbif_id": "3190653",
+    "gbif_id": 3190653,
     "ott_id": 30793
+  },
+  "Albizia julibrissin": {
+    "common_name": "Silktree",
+    "gbif_classification": [
+      {
+        "key": "6",
+        "name": "Plantae",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "7707728",
+        "name": "Tracheophyta",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "220",
+        "name": "Magnoliopsida",
+        "rank": "CLASS"
+      },
+      {
+        "key": "1370",
+        "name": "Fabales",
+        "rank": "ORDER"
+      },
+      {
+        "key": "5386",
+        "name": "Fabaceae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "2972897",
+        "name": "Albizia",
+        "rank": "GENUS"
+      },
+      {
+        "key": "2972983",
+        "name": "Albizia julibrissin",
+        "rank": "SPECIES"
+      }
+    ],
+    "gbif_id": 2972983,
+    "ott_id": 39517
   },
   "Arbutus menziesii": {
     "common_name": "Pacific madrone",
@@ -206,7 +248,7 @@
         "rank": "SPECIES"
       }
     ],
-    "gbif_id": "2882802",
+    "gbif_id": 2882802,
     "ott_id": 214287
   },
   "Betula pendula": {
@@ -248,7 +290,7 @@
         "rank": "SPECIES"
       }
     ],
-    "gbif_id": "5331916",
+    "gbif_id": 5331916,
     "ott_id": 267719
   },
   "Buxus sempervirens": {
@@ -290,8 +332,50 @@
         "rank": "SPECIES"
       }
     ],
-    "gbif_id": "2984671",
+    "gbif_id": 2984671,
     "ott_id": 1000252
+  },
+  "Camphora officinarum": {
+    "common_name": "Camphor",
+    "gbif_classification": [
+      {
+        "key": "6",
+        "name": "Plantae",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "7707728",
+        "name": "Tracheophyta",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "220",
+        "name": "Magnoliopsida",
+        "rank": "CLASS"
+      },
+      {
+        "key": "407",
+        "name": "Laurales",
+        "rank": "ORDER"
+      },
+      {
+        "key": "6688",
+        "name": "Lauraceae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "3033980",
+        "name": "Cinnamomum",
+        "rank": "GENUS"
+      },
+      {
+        "key": "3033991",
+        "name": "Cinnamomum camphora",
+        "rank": "SPECIES"
+      }
+    ],
+    "gbif_id": 7357147,
+    "ott_id": 849188
   },
   "Celtis occidentalis": {
     "common_name": "Common hackberry",
@@ -332,8 +416,50 @@
         "rank": "SPECIES"
       }
     ],
-    "gbif_id": "2984481",
+    "gbif_id": 2984481,
     "ott_id": 74296
+  },
+  "Dalbergia sissoo": {
+    "common_name": "Indian rosewood",
+    "gbif_classification": [
+      {
+        "key": "6",
+        "name": "Plantae",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "7707728",
+        "name": "Tracheophyta",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "220",
+        "name": "Magnoliopsida",
+        "rank": "CLASS"
+      },
+      {
+        "key": "1370",
+        "name": "Fabales",
+        "rank": "ORDER"
+      },
+      {
+        "key": "5386",
+        "name": "Fabaceae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "2968358",
+        "name": "Dalbergia",
+        "rank": "GENUS"
+      },
+      {
+        "key": "2968532",
+        "name": "Dalbergia sissoo",
+        "rank": "SPECIES"
+      }
+    ],
+    "gbif_id": 2968532,
+    "ott_id": 93966
   },
   "Fagus grandifolia": {
     "common_name": "American beech",
@@ -374,8 +500,50 @@
         "rank": "SPECIES"
       }
     ],
-    "gbif_id": "2882274",
+    "gbif_id": 2882274,
     "ott_id": 422459
+  },
+  "Fraxinus excelsior": {
+    "common_name": "European ash",
+    "gbif_classification": [
+      {
+        "key": "6",
+        "name": "Plantae",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "7707728",
+        "name": "Tracheophyta",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "220",
+        "name": "Magnoliopsida",
+        "rank": "CLASS"
+      },
+      {
+        "key": "408",
+        "name": "Lamiales",
+        "rank": "ORDER"
+      },
+      {
+        "key": "6652",
+        "name": "Oleaceae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "3172323",
+        "name": "Fraxinus",
+        "rank": "GENUS"
+      },
+      {
+        "key": "3172358",
+        "name": "Fraxinus excelsior",
+        "rank": "SPECIES"
+      }
+    ],
+    "gbif_id": 3172358,
+    "ott_id": 671802
   },
   "Fraxinus pennsylvanica": {
     "common_name": "Green ash",
@@ -416,7 +584,7 @@
         "rank": "SPECIES"
       }
     ],
-    "gbif_id": "3172348",
+    "gbif_id": 3172348,
     "ott_id": 846451
   },
   "Juglans nigra": {
@@ -458,7 +626,7 @@
         "rank": "SPECIES"
       }
     ],
-    "gbif_id": "3054357",
+    "gbif_id": 3054357,
     "ott_id": 1072887
   },
   "Juniperus virginiana": {
@@ -500,7 +668,7 @@
         "rank": "SPECIES"
       }
     ],
-    "gbif_id": "2684391",
+    "gbif_id": 2684391,
     "ott_id": 78161
   },
   "Lonicera maackii": {
@@ -542,8 +710,50 @@
         "rank": "SPECIES"
       }
     ],
-    "gbif_id": "7902463",
+    "gbif_id": 7902463,
     "ott_id": 660961
+  },
+  "Maclura pomifera": {
+    "common_name": "Osage-orange",
+    "gbif_classification": [
+      {
+        "key": "6",
+        "name": "Plantae",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "7707728",
+        "name": "Tracheophyta",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "220",
+        "name": "Magnoliopsida",
+        "rank": "CLASS"
+      },
+      {
+        "key": "691",
+        "name": "Rosales",
+        "rank": "ORDER"
+      },
+      {
+        "key": "6640",
+        "name": "Moraceae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "2984579",
+        "name": "Maclura",
+        "rank": "GENUS"
+      },
+      {
+        "key": "2984580",
+        "name": "Maclura pomifera",
+        "rank": "SPECIES"
+      }
+    ],
+    "gbif_id": 2984580,
+    "ott_id": 658498
   },
   "Malus domestica": {
     "common_name": "Apple",
@@ -584,7 +794,7 @@
         "rank": "SPECIES"
       }
     ],
-    "gbif_id": "3001244",
+    "gbif_id": 3001244,
     "ott_id": 3902985
   },
   "Morus alba": {
@@ -626,8 +836,50 @@
         "rank": "SPECIES"
       }
     ],
-    "gbif_id": "5361889",
+    "gbif_id": 5361889,
     "ott_id": 658488
+  },
+  "Ocotea porosa": {
+    "common_name": "Imbuia",
+    "gbif_classification": [
+      {
+        "key": "6",
+        "name": "Plantae",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "7707728",
+        "name": "Tracheophyta",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "220",
+        "name": "Magnoliopsida",
+        "rank": "CLASS"
+      },
+      {
+        "key": "407",
+        "name": "Laurales",
+        "rank": "ORDER"
+      },
+      {
+        "key": "6688",
+        "name": "Lauraceae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "3034076",
+        "name": "Ocotea",
+        "rank": "GENUS"
+      },
+      {
+        "key": "7427554",
+        "name": "Ocotea porosa",
+        "rank": "SPECIES"
+      }
+    ],
+    "gbif_id": 7427554,
+    "ott_id": 5919678
   },
   "Ostrya virginiana": {
     "common_name": "Hophornbeam",
@@ -668,7 +920,7 @@
         "rank": "SPECIES"
       }
     ],
-    "gbif_id": "5332289",
+    "gbif_id": 5332289,
     "ott_id": 747780
   },
   "Pinus strobus": {
@@ -710,7 +962,7 @@
         "rank": "SPECIES"
       }
     ],
-    "gbif_id": "5284982",
+    "gbif_id": 5284982,
     "ott_id": 568616
   },
   "Platanus occidentalis": {
@@ -752,7 +1004,7 @@
         "rank": "SPECIES"
       }
     ],
-    "gbif_id": "3152820",
+    "gbif_id": 3152820,
     "ott_id": 62543
   },
   "Populus tremuloides": {
@@ -794,7 +1046,7 @@
         "rank": "SPECIES"
       }
     ],
-    "gbif_id": "3040215",
+    "gbif_id": 3040215,
     "ott_id": 8858
   },
   "Prunus serotina": {
@@ -836,7 +1088,7 @@
         "rank": "SPECIES"
       }
     ],
-    "gbif_id": "3021850",
+    "gbif_id": 3021850,
     "ott_id": 187948
   },
   "Quercus kelloggii": {
@@ -878,7 +1130,7 @@
         "rank": "SPECIES"
       }
     ],
-    "gbif_id": "2878586",
+    "gbif_id": 2878586,
     "ott_id": 403375
   },
   "Quercus robur": {
@@ -920,7 +1172,7 @@
         "rank": "SPECIES"
       }
     ],
-    "gbif_id": "2878688",
+    "gbif_id": 2878688,
     "ott_id": 239659
   },
   "Quercus rubra": {
@@ -962,8 +1214,50 @@
         "rank": "SPECIES"
       }
     ],
-    "gbif_id": "2880539",
+    "gbif_id": 2880539,
     "ott_id": 791115
+  },
+  "Quercus virginiana": {
+    "common_name": "Live oak",
+    "gbif_classification": [
+      {
+        "key": "6",
+        "name": "Plantae",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "7707728",
+        "name": "Tracheophyta",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "220",
+        "name": "Magnoliopsida",
+        "rank": "CLASS"
+      },
+      {
+        "key": "1354",
+        "name": "Fagales",
+        "rank": "ORDER"
+      },
+      {
+        "key": "4689",
+        "name": "Fagaceae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "2877951",
+        "name": "Quercus",
+        "rank": "GENUS"
+      },
+      {
+        "key": "2878092",
+        "name": "Quercus virginiana",
+        "rank": "SPECIES"
+      }
+    ],
+    "gbif_id": 2878092,
+    "ott_id": 272703
   },
   "Salix nigra": {
     "common_name": "Black willow",
@@ -1004,7 +1298,7 @@
         "rank": "SPECIES"
       }
     ],
-    "gbif_id": "5372854",
+    "gbif_id": 5372854,
     "ott_id": 738783
   },
   "Sequoia sempervirens": {
@@ -1046,8 +1340,50 @@
         "rank": "SPECIES"
       }
     ],
-    "gbif_id": "2683909",
+    "gbif_id": 2683909,
     "ott_id": 538150
+  },
+  "Swietenia mahagoni": {
+    "common_name": "West indian mahogany",
+    "gbif_classification": [
+      {
+        "key": "6",
+        "name": "Plantae",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "7707728",
+        "name": "Tracheophyta",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "220",
+        "name": "Magnoliopsida",
+        "rank": "CLASS"
+      },
+      {
+        "key": "933",
+        "name": "Sapindales",
+        "rank": "ORDER"
+      },
+      {
+        "key": "2397",
+        "name": "Meliaceae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "3190483",
+        "name": "Swietenia",
+        "rank": "GENUS"
+      },
+      {
+        "key": "3190485",
+        "name": "Swietenia mahagoni",
+        "rank": "SPECIES"
+      }
+    ],
+    "gbif_id": 3190485,
+    "ott_id": 383061
   },
   "Syringa vulgaris": {
     "common_name": "Common lilac",
@@ -1088,7 +1424,7 @@
         "rank": "SPECIES"
       }
     ],
-    "gbif_id": "5415039",
+    "gbif_id": 5415039,
     "ott_id": 733236
   },
   "Taxus baccata": {
@@ -1130,7 +1466,7 @@
         "rank": "SPECIES"
       }
     ],
-    "gbif_id": "5284517",
+    "gbif_id": 5284517,
     "ott_id": 684215
   },
   "Tilia cordata": {
@@ -1172,7 +1508,7 @@
         "rank": "SPECIES"
       }
     ],
-    "gbif_id": "3152047",
+    "gbif_id": 3152047,
     "ott_id": 218598
   },
   "Tilia platyphyllos": {
@@ -1214,7 +1550,7 @@
         "rank": "SPECIES"
       }
     ],
-    "gbif_id": "3152048",
+    "gbif_id": 3152048,
     "ott_id": 1067735
   },
   "Tilia \u00d7europaea": {
@@ -1260,7 +1596,7 @@
         "rank": "SPECIES"
       }
     ],
-    "gbif_id": "3152046"
+    "gbif_id": 3152046
   },
   "Umbellularia californica": {
     "common_name": "California laurel",
@@ -1301,7 +1637,7 @@
         "rank": "SPECIES"
       }
     ],
-    "gbif_id": "5371727",
+    "gbif_id": 5371727,
     "ott_id": 913214
   }
 }

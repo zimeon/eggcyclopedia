@@ -17,6 +17,7 @@ class Trees():
     def __init__(self, filename=None, load=False):
         """Initialize Trees object."""
         self.trees = {}
+        self.filename = "unknown"
         if filename is not None:
             self.load_tree_list(filename)
         elif load:
@@ -41,6 +42,7 @@ class Trees():
         with open(filename, "r", encoding="utf-8") as fh:
             self.trees = json.load(fh)
         logging.info("Read %d trees from %s", len(self.trees), filename)
+        self.filename = filename
         return self.trees
 
     def write_tree_list(self, filename="trees_processed.json"):
@@ -74,6 +76,16 @@ class Trees():
                         to_add.append(parent)
         for species in to_add:
             self.trees[species] = {}
+
+    def missing_from(self, trees_ref, warnings=True):
+        """Find trees in self missing from reference."""
+        missing = []
+        for species in self.trees:
+            if species not in trees_ref.trees:
+                missing.append(species)
+                if warnings:
+                    logging.info("Species %s in %s but not in %s", species, self.filename, trees_ref.filename)
+        return missing
 
     def merge_data_from(self, trees_processed):
         """Merge in data from past processing.

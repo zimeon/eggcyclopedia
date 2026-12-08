@@ -3,21 +3,31 @@
     "Acer saccharum": {},
     "Acer saccharinum": {},
     "Ailanthus altissima": {},
+    "Albizia julibrissin": {},
     "Arbutus menziesii": {},
     "Betula pendula": {
         "common_name": "Silver birch"
     },
     "Buxus sempervirens": {},
+    "Camphora officinarum": {
+        "common_name": "Camphor"
+    },
     "Celtis occidentalis": {},
+    "Dalbergia sissoo": {},
     "Fagus grandifolia": {},
+    "Fraxinus excelsior": {},
     "Fraxinus pennsylvanica": {},
     "Juglans nigra": {},
     "Juniperus virginiana": {},
     "Lonicera maackii": {},
+    "Maclura pomifera": {},
     "Malus domestica": {
         "common_name": "Apple"
     },
     "Morus alba": {},
+    "Ocotea porosa": {
+        "common_name": "Imbuia"
+    },
     "Ostrya virginiana": {},
     "Pinus strobus": {},
     "Platanus occidentalis": {},
@@ -26,8 +36,10 @@
     "Quercus robur": {},
     "Quercus rubra": {},
     "Quercus kelloggii": {},
+    "Quercus virginiana": {},
     "Salix nigra": {},
     "Sequoia sempervirens": {},
+    "Swietenia mahagoni": {},
     "Syringa vulgaris": {},
     "Taxus baccata": {},
     "Tilia ×europaea": {

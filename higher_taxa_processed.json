@@ -7,6 +7,10 @@
     "common_name": "tree-of-heaven",
     "gbif_id": 3190652
   },
+  "Albizia": {
+    "common_name": "albizia",
+    "gbif_id": 2972897
+  },
   "Arbutus": {
     "common_name": "madrone",
     "gbif_id": 2882796
@@ -42,9 +46,17 @@
     "common_name": "hackberry",
     "gbif_id": 2984479
   },
+  "Cinnamomum": {
+    "common_name": "cinnamon",
+    "gbif_id": 3033980
+  },
   "Cupressaceae": {
     "common_name": "Cypress",
     "gbif_id": 8144
+  },
+  "Dalbergia": {
+    "common_name": "Indian Rosewood",
+    "gbif_id": 2968358
   },
   "Dipsacales": {
     "common_name": "Honeysuckles, Moschatels, And Allies",
@@ -57,6 +69,14 @@
   "Ericales": {
     "common_name": "Heathers, Balsams, Primroses, And Allies",
     "gbif_id": 1353
+  },
+  "Fabaceae": {
+    "common_name": "pea family",
+    "gbif_id": 5386
+  },
+  "Fabales": {
+    "common_name": "Legumes, Milkworts, And Allies",
+    "gbif_id": 1370
   },
   "Fagaceae": {
     "common_name": "Beech Family",
@@ -102,6 +122,10 @@
     "common_name": "honeysuckle",
     "gbif_id": 2888645
   },
+  "Maclura": {
+    "common_name": "osage-orange",
+    "gbif_id": 2984579
+  },
   "Magnoliopsida": {
     "common_name": "Dicots",
     "gbif_id": 220
@@ -122,6 +146,10 @@
     "common_name": "Mallows, Rock-roses, And Allies",
     "gbif_id": 941
   },
+  "Meliaceae": {
+    "common_name": "Mahogany",
+    "gbif_id": 2397
+  },
   "Moraceae": {
     "common_name": "Mulberries",
     "gbif_id": 6640
@@ -129,6 +157,10 @@
   "Morus": {
     "common_name": "mulberry",
     "gbif_id": 2984545
+  },
+  "Ocotea": {
+    "common_name": "Sweetwood",
+    "gbif_id": 3034076
   },
   "Oleaceae": {
     "common_name": "Ash Family",
@@ -213,6 +245,10 @@
   "Simaroubaceae": {
     "common_name": "Quassias",
     "gbif_id": 2395
+  },
+  "Swietenia": {
+    "common_name": "Mahogany",
+    "gbif_id": 3190483
   },
   "Syringa": {
     "common_name": "Lilac",

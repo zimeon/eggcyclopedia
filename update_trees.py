@@ -48,6 +48,8 @@ def main():
         trees.expand_crosses()
         if args.lookup:
             trees_processed = Trees(filename="trees_processed.json")
+            # Warn if any trees in processed are not in the source trees file
+            trees_processed.missing_from(trees)
             trees.merge_data_from(trees_processed)
         trees.lookup_common_names()
         trees.lookup_ott_ids()
@@ -74,7 +76,7 @@ def main():
             if "ott_id" not in trees.trees[species] or "common_name" not in trees.trees[species]:
                 continue
             t = re.sub(" ott" + str(trees.trees[species]["ott_id"]) + r"\b", " (" + trees.trees[species]["common_name"] + ")", t)
-        logging.warning(t)
+        logging.warning("\n%s", t)
         with open("trees_tree.txt", 'w', encoding="utf-8") as fh:
             fh.write(t)
         # treefile = "outfile.tree"
