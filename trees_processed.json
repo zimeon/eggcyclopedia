@@ -251,6 +251,48 @@
     "gbif_id": 2882802,
     "ott_id": 214287
   },
+  "Betula alleghaniensis": {
+    "common_name": "Yellow birch",
+    "gbif_classification": [
+      {
+        "key": "6",
+        "name": "Plantae",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "7707728",
+        "name": "Tracheophyta",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "220",
+        "name": "Magnoliopsida",
+        "rank": "CLASS"
+      },
+      {
+        "key": "1354",
+        "name": "Fagales",
+        "rank": "ORDER"
+      },
+      {
+        "key": "4688",
+        "name": "Betulaceae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "2875008",
+        "name": "Betula",
+        "rank": "GENUS"
+      },
+      {
+        "key": "5331779",
+        "name": "Betula alleghaniensis",
+        "rank": "SPECIES"
+      }
+    ],
+    "gbif_id": 5331779,
+    "ott_id": 452595
+  },
   "Betula pendula": {
     "common_name": "Silver birch",
     "gbif_classification": [
@@ -964,6 +1006,48 @@
     ],
     "gbif_id": 5284982,
     "ott_id": 568616
+  },
+  "Pinus sylvestris": {
+    "common_name": "Scots pine",
+    "gbif_classification": [
+      {
+        "key": "6",
+        "name": "Plantae",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "7707728",
+        "name": "Tracheophyta",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "194",
+        "name": "Pinopsida",
+        "rank": "CLASS"
+      },
+      {
+        "key": "640",
+        "name": "Pinales",
+        "rank": "ORDER"
+      },
+      {
+        "key": "3925",
+        "name": "Pinaceae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "2684241",
+        "name": "Pinus",
+        "rank": "GENUS"
+      },
+      {
+        "key": "5285637",
+        "name": "Pinus sylvestris",
+        "rank": "SPECIES"
+      }
+    ],
+    "gbif_id": 5285637,
+    "ott_id": 568619
   },
   "Platanus occidentalis": {
     "common_name": "American sycamore",

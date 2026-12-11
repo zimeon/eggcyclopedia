@@ -6,20 +6,13 @@ A personal project to document my collection of wooden eggs.
 
 ### 1. Update tree species data
 
-The source file `trees.json` is edited by hand to include new tree species and to set prefered common names that override those from the USDA data dump in `usda_db_2024-12-02.csv.gz`. This file is processed to produce `trees_processed.py` with `update_trees.py -l`.
-
-The same script is then used to look up data for higher taxa and produce an HTML classficiation table with `update_trees.py -c`. Both may be run together:
+The source file `trees.json` is edited by hand to include new tree species and to set prefered common names that override those from the USDA data dump in `usda_db_2024-12-02.csv.gz`. This file is processed to produce `trees_processed.py` with `update_trees.py -l`:
 
 ```
-> ./update_trees.py -l -c
+> ./update_trees.py -c
 INFO:Read 37 trees from trees.json
 INFO:Read 39 trees from trees_processed.json
 INFO:No new data, not updating trees_processed.json
-INFO:Read 69 taxa from higher_taxa_processed.json
-WARNING:Need to lookup {'Buxales': '5939628'}
-WARNING:GBIF does not have common/vernacularName for Buxales (key=5939628)
-INFO:Writing higher taxa data to higher_taxa_processed.json
-INFO:Writing src/_includes/class_table.html...
 ```
 
 Notes:
