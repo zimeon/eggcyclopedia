@@ -97,7 +97,9 @@ class Classifications():
                 if "vernacularName" not in gbif:
                     logging.warning("GBIF does not have common/vernacularName for %s (key=%s)", name, key)
                 else:
-                    self.higher_taxa[name]["common_name"] = gbif["vernacularName"]
+                    # The GBIF data sometimes does not use title case for the common name
+                    # Here we add title() to make sure that is the case
+                    self.higher_taxa[name]["common_name"] = gbif["vernacularName"].title()
                 num_added += 1
         except requests.exceptions.ConnectionError as e:
             logging.warning("GBIF lookup failed: %s", e)

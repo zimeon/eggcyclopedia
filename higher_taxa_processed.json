@@ -1,30 +1,30 @@
 {
   "Acer": {
-    "common_name": "maple",
+    "common_name": "Maple",
     "gbif_id": 3189834
   },
   "Ailanthus": {
-    "common_name": "tree-of-heaven",
+    "common_name": "Tree Of Heaven",
     "gbif_id": 3190652
   },
   "Albizia": {
-    "common_name": "albizia",
+    "common_name": "Albizia",
     "gbif_id": 2972897
   },
   "Arbutus": {
-    "common_name": "madrone",
+    "common_name": "Madrone",
     "gbif_id": 2882796
   },
   "Betula": {
-    "common_name": "birch",
+    "common_name": "Birch",
     "gbif_id": 2875008
   },
   "Betulaceae": {
-    "common_name": "birch",
+    "common_name": "Birch",
     "gbif_id": 4688
   },
   "Buxaceae": {
-    "common_name": "box family",
+    "common_name": "Box Family",
     "gbif_id": 6703
   },
   "Buxales": {
@@ -35,23 +35,23 @@
     "gbif_id": 2984666
   },
   "Cannabaceae": {
-    "common_name": "Hemp",
+    "common_name": "Hop Family",
     "gbif_id": 2384
   },
   "Caprifoliaceae": {
-    "common_name": "Honeysuckle",
+    "common_name": "Honeysuckle Family",
     "gbif_id": 6710
   },
   "Celtis": {
-    "common_name": "hackberry",
+    "common_name": "Hackberry",
     "gbif_id": 2984479
   },
   "Cinnamomum": {
-    "common_name": "cinnamon",
+    "common_name": "Cinnamon",
     "gbif_id": 3033980
   },
   "Cupressaceae": {
-    "common_name": "Cypress",
+    "common_name": "Juniper Family",
     "gbif_id": 8144
   },
   "Dalbergia": {
@@ -71,7 +71,7 @@
     "gbif_id": 1353
   },
   "Fabaceae": {
-    "common_name": "pea family",
+    "common_name": "Pea Family",
     "gbif_id": 5386
   },
   "Fabales": {
@@ -87,11 +87,11 @@
     "gbif_id": 1354
   },
   "Fagus": {
-    "common_name": "beech",
+    "common_name": "Beech",
     "gbif_id": 2874875
   },
   "Fraxinus": {
-    "common_name": "ash",
+    "common_name": "Ash",
     "gbif_id": 3172323
   },
   "Juglandaceae": {
@@ -99,11 +99,11 @@
     "gbif_id": 2499
   },
   "Juglans": {
-    "common_name": "walnut",
+    "common_name": "Walnut",
     "gbif_id": 3054350
   },
   "Juniperus": {
-    "common_name": "juniper",
+    "common_name": "Juniper",
     "gbif_id": 2684359
   },
   "Lamiales": {
@@ -111,7 +111,7 @@
     "gbif_id": 408
   },
   "Lauraceae": {
-    "common_name": "laurel",
+    "common_name": "Laurel",
     "gbif_id": 6688
   },
   "Laurales": {
@@ -119,11 +119,11 @@
     "gbif_id": 407
   },
   "Lonicera": {
-    "common_name": "honeysuckle",
+    "common_name": "Honeysuckle",
     "gbif_id": 2888645
   },
   "Maclura": {
-    "common_name": "osage-orange",
+    "common_name": "Osage-Orange",
     "gbif_id": 2984579
   },
   "Magnoliopsida": {
@@ -135,7 +135,7 @@
     "gbif_id": 1414
   },
   "Malus": {
-    "common_name": "Apple",
+    "common_name": "Apples",
     "gbif_id": 3001068
   },
   "Malvaceae": {
@@ -143,7 +143,7 @@
     "gbif_id": 6685
   },
   "Malvales": {
-    "common_name": "Mallows, Rock-roses, And Allies",
+    "common_name": "Mallows, Rock Roses, And Allies",
     "gbif_id": 941
   },
   "Meliaceae": {
@@ -151,11 +151,11 @@
     "gbif_id": 2397
   },
   "Moraceae": {
-    "common_name": "Mulberries",
+    "common_name": "Mulberry Family",
     "gbif_id": 6640
   },
   "Morus": {
-    "common_name": "mulberry",
+    "common_name": "Mulberry",
     "gbif_id": 2984545
   },
   "Ocotea": {
@@ -167,7 +167,7 @@
     "gbif_id": 6652
   },
   "Ostrya": {
-    "common_name": "hophornbeam",
+    "common_name": "Hophornbeam",
     "gbif_id": 8091875
   },
   "Pinaceae": {
@@ -183,7 +183,7 @@
     "gbif_id": 194
   },
   "Pinus": {
-    "common_name": "pine",
+    "common_name": "Pine",
     "gbif_id": 2684241
   },
   "Plantae": {
@@ -195,11 +195,11 @@
     "gbif_id": 6693
   },
   "Platanus": {
-    "common_name": "plane tree",
+    "common_name": "Plane Tree",
     "gbif_id": 3152811
   },
   "Populus": {
-    "common_name": "poplar",
+    "common_name": "Poplar",
     "gbif_id": 3040183
   },
   "Proteales": {
@@ -207,11 +207,11 @@
     "gbif_id": 400
   },
   "Prunus": {
-    "common_name": "plum",
+    "common_name": "Plum",
     "gbif_id": 3020559
   },
   "Quercus": {
-    "common_name": "oak",
+    "common_name": "Oak",
     "gbif_id": 2877951
   },
   "Rosaceae": {
@@ -227,11 +227,11 @@
     "gbif_id": 6664
   },
   "Salix": {
-    "common_name": "willow",
+    "common_name": "Willow",
     "gbif_id": 3039576
   },
   "Sapindaceae": {
-    "common_name": "Pride-of-india Family",
+    "common_name": "Pride-Of-India Family",
     "gbif_id": 6657
   },
   "Sapindales": {
@@ -239,11 +239,11 @@
     "gbif_id": 933
   },
   "Sequoia": {
-    "common_name": "coast redwood",
+    "common_name": "Coast Redwood",
     "gbif_id": 2683908
   },
   "Simaroubaceae": {
-    "common_name": "Quassias",
+    "common_name": "Tree-Of-Heaven Family",
     "gbif_id": 2395
   },
   "Swietenia": {
@@ -263,7 +263,7 @@
     "gbif_id": 2684902
   },
   "Tilia": {
-    "common_name": "linden",
+    "common_name": "Linden",
     "gbif_id": 3152041
   },
   "Tracheophyta": {
